@@ -23,8 +23,13 @@ class Point implements Cloneable {
         return result;
     }
 
+
     @Override
-    public Point clone() throws CloneNotSupportedException {
-        return (Point) super.clone();
+    public Point clone() {
+        try {
+            return (Point) super.clone();
+        } catch (CloneNotSupportedException e) {
+            throw new AssertionError(e);
+        }
     }
 }
