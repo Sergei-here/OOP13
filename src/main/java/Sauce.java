@@ -17,14 +17,6 @@ class Sauce {
         this.name = name;
     }
 
-    public String getName() {
-        return name;
-    }
-
-    public String getSharpness() {
-        return sharpness;
-    }
-
     public String getDescription() {
         return "Соус " + name + ": " + sharpness;
     }
